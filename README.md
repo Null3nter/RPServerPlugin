@@ -12,6 +12,7 @@ No external bot hosting required.
 - **Manual bypass list** in `config.yml` (UUID or username) – skips Discord entirely
 - **Restriction system** – unlinked players cannot move, interact, break/place blocks, or use most commands until verified
 - **Live chat sync** – in-game chat is forwarded to a Discord webhook
+- **Dual ticket system** – public + SMP private ticket panels and channels
 - Fully self-contained JAR (JDA is shaded)
 
 ## Requirements
@@ -56,6 +57,7 @@ manual-bypass-players:
 | `/link`                    | Generates a temporary 4-digit code for Discord           | `rpserver.link`    |
 | `/plusone [player\|remove]`| Invite one friend or remove your current plus-one        | `rpserver.plusone` |
 | `/forceverify <player>`    | Manually verify a player (admin/owner)                   | `rpserver.admin`   |
+| `/ticket <message>`        | Submit a support ticket                                  | –                  |
 | `/verify <code>` (Discord) | Links the Minecraft account if the user has an allowed role | –                |
 
 ### Plus-One rules
@@ -72,7 +74,7 @@ manual-bypass-players:
 mvn clean package
 ```
 
-The shaded JAR will be in `target/RPServerPlugin-1.2.0.jar`.
+The shaded JAR will be in `target/RPServerPlugin-1.4.0.jar`.
 
 ## License
 
