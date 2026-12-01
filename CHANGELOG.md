@@ -2,7 +2,7 @@
 
 ---
 
-## Current Version: 1.3.0
+## Current Version: 1.4.0
 
 ### Core Features
 
@@ -12,7 +12,7 @@
 4. **Staff Links** – `/stafflink <player> <discord_id>` + `manual-staff-link-list`
 5. **Plus-One System** – `/plusone` with cooldown and auto-revoke on role loss
 6. **Live Chat Sync** – In-game chat → `chat-webhook-url`
-7. **Support Tickets** – `/ticket <message>` posts a rich embed to `ticket-channel-id`
+7. **Support Tickets** – Dual system: public + SMP private ticket panels and channels
 8. **Hierarchy Management (Discord)**
    - `/management-owner` – Guild Owner only; manages `co-owner-ids`
    - `/management-admin` – Owner/Co-Owners; manages `staff-role-ids`
@@ -57,6 +57,10 @@ restriction-message: "&cYou must link your Discord account to play!"
 | `/management-owner-admin` (Discord) | Manage bot-admin roles | Owner / Co-Owner |
 
 ### Version History
+
+#### 1.4.0
+- Dual ticket system: public + SMP private panels and channels
+- Related config and TicketManager rewiring
 
 #### 1.3.0
 - Hierarchy management slash commands
